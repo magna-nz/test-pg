@@ -1,0 +1,9 @@
+name: forgetop-it-273a1ee6
+on:
+  workflow_dispatch:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    environment: forgetop-it-273a1ee6
+    steps:
+      - run: echo approved
