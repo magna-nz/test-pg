@@ -1,9 +1,0 @@
-name: forgetop-it-a2f5cad1
-on:
-  workflow_dispatch:
-jobs:
-  gate:
-    runs-on: ubuntu-latest
-    environment: forgetop-it-a2f5cad1
-    steps:
-      - run: echo approved
