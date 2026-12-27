@@ -1,9 +1,0 @@
-name: forgetop-it-115c7899
-on:
-  workflow_dispatch:
-jobs:
-  gate:
-    runs-on: ubuntu-latest
-    environment: forgetop-it-115c7899
-    steps:
-      - run: echo approved
