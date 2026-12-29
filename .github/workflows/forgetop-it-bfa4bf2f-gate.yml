@@ -1,0 +1,9 @@
+name: forgetop-it-bfa4bf2f
+on:
+  workflow_dispatch:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    environment: forgetop-it-bfa4bf2f
+    steps:
+      - run: echo approved
